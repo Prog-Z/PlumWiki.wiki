@@ -5,7 +5,7 @@
   - /feed
 ## Params
 - Pas de cooldown pour les téléportations
-- Home Limit : **5**
+- Home Limit : **10**
 - Max outside claim : **10 000** blocks (100x100)
 - Achat de parcelles :
   - **1** parcelle résidentielle au village de départ
