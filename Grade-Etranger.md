@@ -15,5 +15,9 @@
   - /r < message > (répond au dernier message)
 
 ## Params
-+ Home Limit : 1
-+ Max outside claim : 225 blocks (15x15) 
+- Cooldown de 4sec avant téleportation et 10s entre chaque commande de téléportation
+- Home Limit : 1
+- Max outside claim : 225 blocks (15x15)
+- Achat de parcelles :
+  - **0** parcelle résidentielle au village de départ
+  - **0** shop au village de départ 
