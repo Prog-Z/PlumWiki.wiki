@@ -13,6 +13,9 @@
 - Messages :
   - /msg < player > < message >
   - /r < message > (répond au dernier message)
+- Rank
+  - /ar check
+  - /ar leaderboard
 
 ## Params
 - Cooldown de **4s** avant téleportation et **10s** entre chaque commande de téléportation
