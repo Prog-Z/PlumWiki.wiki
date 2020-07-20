@@ -4,7 +4,7 @@
   - /mail 
 ## Params
 - Pas de cooldown pour les téléportations
-- Home Limit : 5
+- Home Limit : **5**
 - Max outside claim : **2025** blocks (45x45)
 - Achat de parcelles :
   - **1** parcelle résidentielle au village de départ
