@@ -7,7 +7,7 @@ Ce wiki recense les paramètre du serveur qui peuvent intéresser les joueurs.
 Il y a plusieurs grades sur le serveurs :
 
 | Rang actuel |     | Rang suivant |  Temps | Vip ? |
-|-------------|:---:|:------------:|:-------|:-----:|
+|-------------|:---:|:------------|:-------|:-----:|
 | [Etranger](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Etranger) | >> | [Paysan](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Paysan) | 5h | ❌ |
 | [Paysan](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Paysan) | >> | [Marchand](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Marchand)   | 20h | ❌ |
 | [Marchand](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Marchand) | >> | [Chevalier](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Chevalier) | 50h | ❌ |
