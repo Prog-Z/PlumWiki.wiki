@@ -38,3 +38,4 @@
 | <img src="" width="40" height="40" alt=""> Clock | 9G |
 | <img src="" width="40" height="40" alt=""> Golden apple | 14G |
 | <img src="" width="40" height="40" alt=""> Turtle Helmet | 20G |
+| <img src="" width="40" height="40" alt=""> Bucket | 3G |

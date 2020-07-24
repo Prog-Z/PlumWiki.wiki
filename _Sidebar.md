@@ -13,3 +13,5 @@
 - [Bûcheron](https://github.com/Prog-Z/PlumWiki/wiki/Job-Bucheron)
 - [Mineur](https://github.com/Prog-Z/PlumWiki/wiki/Job-Mineur)
 - [Forgeron](https://github.com/Prog-Z/PlumWiki/wiki/Job-Forgeron)
+- [Pêcheur](https://github.com/Prog-Z/PlumWiki/wiki/Job-Pecheur)
+- [Enchanteur](https://github.com/Prog-Z/PlumWiki/wiki/Job-Enchanteur)
