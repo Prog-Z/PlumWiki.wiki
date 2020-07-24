@@ -1,5 +1,5 @@
 ## Break
-| Bloc | Prix |
+| Bloc | Récompenses |
 |:-----|:----:|
 | <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c5/Oak_Log_Axis_Y_JE5_BE3.png" width="40" height="40" alt="oak_log"> Oak Log | 1G |
 | <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/d/d4/Birch_Log_Axis_Y_JE5_BE3.png" width="40" height="40" alt="birch_log"> Birch Log | 1G |
