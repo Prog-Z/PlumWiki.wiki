@@ -10,4 +10,4 @@
 - [Duc](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Duc)
 
 ## Jobs
-- [Bûcheron]()
+- [Bûcheron](https://github.com/Prog-Z/PlumWiki/wiki/Job-Bucheron)

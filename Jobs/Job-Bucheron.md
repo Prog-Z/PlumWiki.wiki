@@ -1,7 +1,7 @@
 ## Break
 | Bloc | Prix |
 |:-----|:----:|
-| ![oak_log](https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c5/Oak_Log_Axis_Y_JE5_BE3.png) Oak Log | 1G |
+| <img src="https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c5/Oak_Log_Axis_Y_JE5_BE3.png" width="20" height="20" alt="oak_log"> Oak Log | 1G |
 | ![birch_log](https://gamepedia.cursecdn.com/minecraft_gamepedia/c/c5/Birch_Log_Axis_Y_JE5_BE3) Birch Log | 1G |
 | ![spruce_log](https://gamepedia.cursecdn.com/minecraft_gamepedia/5/51/Spruce_Log_Axis_Y_JE5_BE3.png) Spruce Log | 1G |
 | ![dark_oak_log](https://gamepedia.cursecdn.com/minecraft_gamepedia/9/93/Dark_Oak_Log_Axis_Y_JE5_BE3.png) Dark Oak Log | 1G |
