@@ -8,3 +8,6 @@
 - [Baron](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Baron)
 - [Comte](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Comte)
 - [Duc](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Duc)
+
+## Jobs
+- [Bûcheron]()
