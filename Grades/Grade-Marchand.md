@@ -3,6 +3,7 @@
 - Social
   - /mail 
 ## Params
+- Accès aux tables d'enchantement de la mairie
 - Pas de cooldown pour les téléportations
 - Home Limit : **5**
 - Max outside claim : **2025** blocks (45x45)
