@@ -8,7 +8,7 @@ Il y a plusieurs grades sur le serveurs :
 
 | Rang actuel |     | Rang suivant |  Temps | Vip ? |
 |-------------|:---:|:------------|:-------|:-----:|
-| [Etranger](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Etranger) | >> | [Paysan](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Paysan) | 5h | ❌ |
+| [Etranger](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Etranger) | >> | [Paysan](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Paysan) | 3h | ❌ |
 | [Paysan](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Paysan) | >> | [Marchand](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Marchand)   | 10h | ❌ |
 | [Marchand](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Marchand) | >> | Bourgeois | 15h | ❌ |
 | Bourgeois | >> | [Chevalier](https://github.com/Prog-Z/PlumWiki/wiki/Grade-Chevalier) | 50h | ❌ |
